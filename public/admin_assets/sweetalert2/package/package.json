@@ -76,9 +76,9 @@
     "accessible"
   ],
   "scripts": {
-    "start": "gulp develop --continue-on-error --skip-minification --skip-standalone",
+    "start": "node init && gulp develop --continue-on-error --skip-minification --skip-standalone",
     "lint": "stylelint src/**/*.scss && eslint src cypress *.js *.ts && prettier --check src/**/*.js cypress/**/*.js *.js",
-    "build": "gulp build",
+    "build": "node init && gulp build",
     "test": "cypress run --headless",
     "check-types": "tsc --noEmit -p jsconfig.json",
     "cypress:open": "cypress open"
